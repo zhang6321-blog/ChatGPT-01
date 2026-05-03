@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>对话小说改编游戏</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>对话小说改编游戏</h1>
+        <p class="subtitle">AI 作为 NPC，玩家通过对话闯关</p>
+      </header>
+
+      <section id="log" class="log" aria-live="polite"></section>
+
+      <form id="chat-form" class="chat-form">
+        <input
+          id="player-input"
+          type="text"
+          placeholder="输入你要对 NPC 说的话…"
+          autocomplete="off"
+          required
+        />
+        <button type="submit">发送</button>
+      </form>
+
+      <footer>
+        <small>支持 GitHub Pages 静态部署</small>
+      </footer>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
